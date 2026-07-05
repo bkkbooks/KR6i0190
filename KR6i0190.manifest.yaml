@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0190_000.yaml, hash: 'sha256:72b57640ca93c4bc868a19f5ef75cf36419b3a957ddedb0dab9705f19027182c'}
-  - {seq: 1, filename: KR6i0190_001.yaml, hash: 'sha256:553a5fe5ff4f0dcf6b89ccd9b4f70acaa96ebee2235ba4b53d7f79591607f27a'}
+  - {seq: 1, filename: KR6i0190_001.yaml, hash: 'sha256:4f9f34708d286d8a119ca0c1efecf6368cf4eb7701bae7eaf15289a694e8a1ec'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0190_001.markers.yaml, hash: 'sha256:ac6300bccf6f3ba53fea4b4ab7aef475ecaad3c5ade6693991e407bddea25c9d'}
+  - {seq: 0, role: markers, filename: assets/KR6i0190_000.markers.yaml, hash: 'sha256:3808385719a5dfdfe19ec1fd3788c59213baff49e8f49f00bd8e05b7c78a6eac'}
+  - {seq: 1, role: markers, filename: assets/KR6i0190_001.markers.yaml, hash: 'sha256:09d768cd81f6932452cc08379f2d7346d791e259fc6dc6ded9d41d9702f5216a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說龍施菩薩本起經
   type: juan
   level: 1
-hash: sha256:845fa3cc3a4d07793e7f5d41905da5a525f3df9e81abfb3023e4066cc3e27178
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a818a7f3c4004f717b5c580b161caa037e376c8d83f6161ba49b5660bb9f78e7
