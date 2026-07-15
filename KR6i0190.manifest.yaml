@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0190/v1
 canonical_location: https://kanripo.org/bkk/KR6i0190/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說龍施菩薩本起經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0190_000.yaml, hash: 'sha256:72b57640ca93c4bc868a19f5ef75cf36419b3a957ddedb0dab9705f19027182c'}
-  - {seq: 1, filename: KR6i0190_001.yaml, hash: 'sha256:4f9f34708d286d8a119ca0c1efecf6368cf4eb7701bae7eaf15289a694e8a1ec'}
+  - {seq: 1, filename: KR6i0190_001.yaml, hash: 'sha256:42a67d9f328d5d54109c05dc3315aff584556d39df2978a4f8e3f40ac1e912dd'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0190_000.markers.yaml, hash: 'sha256:3808385719a5dfdfe19ec1fd3788c59213baff49e8f49f00bd8e05b7c78a6eac'}
-  - {seq: 1, role: markers, filename: assets/KR6i0190_001.markers.yaml, hash: 'sha256:09d768cd81f6932452cc08379f2d7346d791e259fc6dc6ded9d41d9702f5216a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0190_001.markers.yaml, hash: 'sha256:e6c8f2aaba819ea99d5720acbea5c2e96e1c201064a0092f4376935aa9e4f1a5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說龍施菩薩本起經
   type: juan
   level: 1
-hash: sha256:a818a7f3c4004f717b5c580b161caa037e376c8d83f6161ba49b5660bb9f78e7
+hash: sha256:75a76e5cf08a3052ff04c8f75db6644c36cb46e369bb49bc90ae8d5dbf3136c4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
